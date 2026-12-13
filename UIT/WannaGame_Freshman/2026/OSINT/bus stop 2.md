@@ -1,6 +1,6 @@
 # WannaGame_Freshman_2026 - bus stop 2
 
-Description
+## Description
 
 <img width="607" height="105" alt="image" src="https://github.com/user-attachments/assets/1584f06a-c98a-4242-afca-22cff5e14741" />
 
