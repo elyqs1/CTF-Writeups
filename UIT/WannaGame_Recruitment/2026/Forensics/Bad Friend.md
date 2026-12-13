@@ -1,4 +1,4 @@
-# WannaGame_CyberKnight - Bad Friend
+# WannaGame_Recruitment - Bad Friend
 
 ## Description: 
 ```text
