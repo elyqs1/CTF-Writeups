@@ -1,6 +1,6 @@
 # WannaGame_Freshman_2026 - Where is Shu Bean
 
-Description
+## Description
 
 <img width="984" height="171" alt="image" src="https://github.com/user-attachments/assets/0f42a862-9442-4b6a-8f19-44aa6d23818b" />
 
