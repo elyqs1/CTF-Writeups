@@ -15,13 +15,19 @@ Sử dụng `volatility 3` plugin `windows.consoles` hay `windows.cmdscan` để
 
 <img width="1334" height="118" alt="image" src="https://github.com/user-attachments/assets/cbfda9de-41da-48b0-8337-46e766ba7542" />
 
-Hai cách trên sử dụng không được. Thử kiểm tra với tool plugin `windows.cmdline`. Trích xuất được
+Hai cách trên sử dụng không được. Thử kiểm tra với plugin `windows.cmdline`. 
+
+<img width="1647" height="172" alt="image" src="https://github.com/user-attachments/assets/3f89158e-0371-4003-ade0-30ef0f795380" />
+
+Trích xuất được
 
 `4276    WinRAR.exe      "C:\Program Files\WinRAR\WinRAR.exe" "C:\Users\NG_Bao\Downloads\DontOpenItPls.rar"`
 
 Nhân viên `NG_Bao` đã mở `DontOpenItPls.rar` bằng tiến trình `WinRAR.exe`
 
 Tiến hành extract `DontOpenItPls.rar` bằng plugin `windows.filescan` và `windows.dumpfiles`.
+
+<img width="1647" height="172" alt="image" src="https://github.com/user-attachments/assets/3f89158e-0371-4003-ade0-30ef0f795380" />
 
 Thu được 
 
