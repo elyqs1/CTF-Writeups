@@ -1,6 +1,6 @@
 # WannaGame_Freshman_2026 - Bad Bunny
 
-Description:
+## Description:
 <img width="1201" height="162" alt="image" src="https://github.com/user-attachments/assets/768d1064-baf3-4dfc-87a0-6fe0f18e2f51" />
 
 Bức ảnh được cung cấp
