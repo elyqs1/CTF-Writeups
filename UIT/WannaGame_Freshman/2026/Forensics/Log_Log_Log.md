@@ -46,7 +46,7 @@ Correct!
 
 <img width="1342" height="105" alt="image" src="https://github.com/user-attachments/assets/d09a11d4-153f-44af-8992-fa1c240b0018" />
 
-### Q6
+### Q6. The Python process created another file on the Desktop. What was its filename?
 
 Nhìn vào các dòng log, tiến trình `python3.12` đã tạo ra  `duahettienday.txt`
 <img width="1348" height="196" alt="image" src="https://github.com/user-attachments/assets/a840f352-5f59-4215-b8b3-d4f52fe2e2d2" />
