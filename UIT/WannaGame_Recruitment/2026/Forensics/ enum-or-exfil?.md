@@ -1,4 +1,4 @@
-# WannaGame-Recruit-2026-Solutions
+# WannaGame-Recruitment-2026  - enum-or-exfil?  
 **Statement:** [enum-or-exfil?](https://drive.google.com/file/d/1bVYRk07nIVl9CKht5-p-rfBqpbxaAQId/view?usp=sharing)
 
 First of all, we're given a Packet Capture file (PCAP), there are lots of packets here.
