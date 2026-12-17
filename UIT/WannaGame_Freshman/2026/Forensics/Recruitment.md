@@ -32,7 +32,7 @@ Mở link đó
 
 <img width="1914" height="95" alt="image" src="https://github.com/user-attachments/assets/54c718d3-dbea-4fab-ba5b-aa738a43b36e" />
 
-Tiếp tục thực thi lệnh trên bằng powershell, có thêm flag `-e`, chứng tỏ đoạn mã thực thi đã bị encode bằng base64, tiến hành decode
+Tiếp tục thực thi lệnh trên bằng powershell, có thêm flag `-e`, (thông tin tại https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pwsh?view=powershell-7.6) chứng tỏ đoạn mã thực thi đã bị encode bằng base64, tiến hành decode
 
 <img width="1540" height="747" alt="image" src="https://github.com/user-attachments/assets/58eb0b29-bfe8-4ce1-8421-d0f9cd492c6f" />
 
